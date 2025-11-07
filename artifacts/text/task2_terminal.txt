@@ -1,0 +1,3 @@
+$ php php/task2_reverse_string.php
+Original string: Codex Automation
+Reversed string: noitamotuA xedoC

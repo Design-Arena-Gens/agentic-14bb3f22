@@ -1,0 +1,3 @@
+$ php php/task1_largest.php
+Input numbers: 45, 99, 27
+Largest number: 99
